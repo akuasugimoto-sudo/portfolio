@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="プログラマーとしての制作実績とスキルを紹介するポートフォリオ">
+    <title>My Portfolio | Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">MY PORTFOLIO</h2>
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <p class="sub-title">DEVELOPER PORTFOLIO</p>
+        <h1>CREATIVE<br>DEVELOPER.</h1>
+        <p>技術とアイデアで、新しい体験を作る。</p>
+        <a href="#projects" class="main-button">作品を見る ↓</a>
+    </section>
+
+    <section id="about" class="section">
+        <p class="section-label">01 / ABOUT</p>
+        <h2>自己紹介</h2>
+        <p>
+            プログラミングとゲーム開発を学びながら、
+            自分のアイデアを形にすることに挑戦しています。
+        </p>
+    </section>
+
+    <section id="skills" class="section">
+        <p class="section-label">02 / SKILLS</p>
+        <h2>技術・スキル</h2>
+        <div class="skill-list">
+            <div>C#</div>
+            <div>Unity</div>
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>Git / GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <p class="section-label">03 / PROJECTS</p>
+        <h2>制作実績</h2>
+
+        <article class="project-card">
+            <div class="project-image">
+                PROJECT 01
+            </div>
+            <div class="project-info">
+                <h3>Original Project</h3>
+                <p>これから制作するオリジナル作品です。</p>
+                <p class="tags">HTML / CSS / JavaScript</p>
+            </div>
+        </article>
+    </section>
+
+    <section id="contact" class="section">
+        <p class="section-label">04 / CONTACT</p>
+        <h2>お問い合わせ</h2>
+        <p>ご覧いただきありがとうございます。</p>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="main-button">
+            GitHub
+        </a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

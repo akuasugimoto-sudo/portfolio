@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10131c;
+    color: #ffffff;
+    font-family: Arial, "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292e3d;
+}
+
+.logo {
+    letter-spacing: 3px;
+    color: #70aaff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #70aaff;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 130px 10%;
+    background: linear-gradient(120deg, #151d32, #10131c);
+}
+
+.sub-title,
+.section-label {
+    color: #70aaff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 9vw, 90px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #c3cad8;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: #397fe8;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #5596ff;
+    transform: translateY(-3px);
+}
+
+.section {
+    padding: 90px 10%;
+    border-bottom: 1px solid #292e3d;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin: 15px 0 25px;
+}
+
+.section > p:not(.section-label) {
+    color: #c3cad8;
+    max-width: 700px;
+}
+
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+}
+
+.skill-list div {
+    padding: 20px;
+    background: #1d2433;
+    border: 1px solid #343d50;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #1d2433;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.project-image {
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #243d66, #172034);
+    color: #70aaff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.project-info {
+    padding: 30px;
+}
+
+.project-info p {
+    color: #c3cad8;
+    margin-top: 10px;
+}
+
+.tags {
+    color: #70aaff !important;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8d96a8;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 100px 7%;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+}
